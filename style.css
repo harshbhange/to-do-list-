@@ -1,0 +1,107 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+* {
+    margin: 0;
+    padding: 0;
+    font-family: "Roboto", sans-serif;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+h1 {
+    margin-top: 1rem;
+    margin-bottom: 1rem;
+}
+.to-do-list-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1.5rem 0;
+    padding: 1rem;
+    width: 40%;
+    border-radius: 0.2rem;
+    box-shadow: 1px 1px 19px 3px #ffffff54;
+    background-color: #f9f9f9;
+}
+.completed {
+    text-decoration: line-through blue;
+}
+.input-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    border: 1px solid blue;
+    padding: 0.2rem;
+    border-radius: 0.3rem;
+}
+.task-input {
+    font-size: 14px;
+    padding: 0.2rem;
+    outline: 0;
+    border: 0;
+}
+.task-submit-button {
+    padding: 0.2rem;
+    border: 0;
+    outline: 0;
+}
+.list-container {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem 0;
+}
+.list-item {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.2rem 0;
+    border: 1px solid black;
+    padding: 0.2rem;
+    margin-top: 0.2rem;
+    margin-bottom: 0.2rem;
+    width: 80%;
+    border-radius: 0.3rem;
+}
+.item-text {
+    padding-top: 0.3rem;
+    padding-bottom: 0.3rem;
+    width: 100%;
+}
+.list-button-container {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-evenly;
+    margin-top: 0.2rem;
+    margin-bottom: 0.2rem;
+    width: 100%;
+}
+
+.animated-gradient {
+    position: relative;
+    background: linear-gradient(45deg, #cbd4fb 0%, #d1a5fd 50%, #b899ff 100%);
+    background-size: 200% 200%;
+    animation: gradient-shift 8s ease alternate infinite;
+    overflow: hidden;
+}
+
+@keyframes gradient-shift {
+    0% {
+        background-position: 0% 50%;
+    }
+    50% {
+        background-position: 100% 50%;
+    }
+    100% {
+        background-position: 0% 50%;
+    }
+}
